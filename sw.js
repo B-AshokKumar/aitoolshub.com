@@ -1,4 +1,4 @@
-const CACHE_NAME = "ai-tools-cache-v1.18.3";
+const CACHE_NAME = "ai-tools-cache-v1.18.7";
 
 const urlsToCache = [
   "/",
