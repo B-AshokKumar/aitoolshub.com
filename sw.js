@@ -1,10 +1,11 @@
-const CACHE_NAME = "ai-tools-cache-v1.18.8";
+const CACHE_NAME = "ai-tools-cache-v1.18.9";
 
 const urlsToCache = [
   "/",
   "/index.html",
   "/offline.html",
   "/manifest.json",
+  "/age-policy.js",
   "/icon-192.png",
   "/icon-512.png",
   "/how-to-use.html",
@@ -45,7 +46,7 @@ self.addEventListener("activate", event => {
 
         cacheNames.map(cache => {
 
-          if(cache !== CACHE_NAME){
+          if(cache !== CACHE_NAME && cache.startsWith("ai-tools-cache-")){
 
             return caches.delete(cache);
 

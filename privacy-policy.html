@@ -416,6 +416,23 @@ The availability and type of age-related information may depend
 on Google Play services, user or account settings, regional
 availability, and applicable requirements.
 </p>
+<p>
+Within the Android application, AI Tools Hub uses the age-range lower
+bound made available by Google Play to make an in-app access decision.
+The age range is held in memory for that decision and is not sent to
+external AI providers by AI Tools Hub. The application exposes only a
+coarse access tier to its trusted first-party website interface so that
+provider links can be restricted consistently.
+</p>
+
+<p>
+When the website is opened directly in a standalone browser, independent
+website age assurance is not yet integrated. For this reason, AI tool
+launch links are disabled in standalone browsers while public information
+and learning resources remain available. This browser-side restriction
+should not be interpreted as a substitute for a separate server-side age
+assurance system.
+</p>
 
 <p>
 AI Tools Hub does not use this functionality as a substitute
